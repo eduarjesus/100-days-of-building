@@ -1,0 +1,7 @@
+{
+  "id": "D26",
+  "project": "timezone-overlap",
+  "input": "09–17 in Panama and New York on 2026-07-15",
+  "expected": "Shared time is 09–16 in Panama and 10–17 in New York.",
+  "edge_case": "Show an explicit empty state for disjoint intervals."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "B01",
+  "project": "git-time-machine",
+  "input": "Three commits create, edit and delete notes.md",
+  "expected": "The timeline shows all three events in order.",
+  "edge_case": "Handle a repository without commits."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "B13",
+  "project": "physics-pendulum",
+  "input": "Zero starting angle and zero velocity",
+  "expected": "Both models remain at rest for 100 steps.",
+  "edge_case": "Reject nonpositive length."
+}

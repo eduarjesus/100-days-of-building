@@ -1,0 +1,7 @@
+{
+  "id": "D37",
+  "project": "docker-pulse",
+  "input": "Mock containers web running and db exited",
+  "expected": "Show two rows and one running container.",
+  "edge_case": "Distinguish an unreachable daemon from zero containers."
+}

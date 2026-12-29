@@ -1,0 +1,7 @@
+{
+  "id": "D56",
+  "project": "semantic-search-mini",
+  "input": "Query car repair against vehicle maintenance and banana bread",
+  "expected": "Display both rankings and record whether each retrieves vehicle maintenance first.",
+  "edge_case": "Explain missing local model files and allow a lexical-only run."
+}

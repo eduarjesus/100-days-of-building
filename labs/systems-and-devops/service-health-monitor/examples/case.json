@@ -1,0 +1,7 @@
+{
+  "id": "D41",
+  "project": "service-health-monitor",
+  "input": "Four checks return 200, 503, timeout, 204",
+  "expected": "Two successful checks give 50% sample availability.",
+  "edge_case": "Show no data before any checks run."
+}

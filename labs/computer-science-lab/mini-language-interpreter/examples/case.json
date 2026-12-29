@@ -1,0 +1,7 @@
+{
+  "id": "D60",
+  "project": "mini-language-interpreter",
+  "input": "2 + 3 * 4",
+  "expected": "The tree has addition at its root and evaluates to 14.",
+  "edge_case": "Report the position of an unmatched parenthesis."
+}

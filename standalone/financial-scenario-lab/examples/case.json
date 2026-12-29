@@ -1,0 +1,7 @@
+{
+  "id": "I02",
+  "project": "financial-scenario-lab",
+  "input": "Principal 600 at zero interest with payments of 100 versus 150",
+  "expected": "Schedules close after six and four periods respectively with zero interest.",
+  "edge_case": "Cap the final payment at the amount due and disclose all rate assumptions."
+}

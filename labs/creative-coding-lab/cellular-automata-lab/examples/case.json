@@ -1,0 +1,7 @@
+{
+  "id": "D58",
+  "project": "cellular-automata-lab",
+  "input": "Centered horizontal three-cell line on a 5×5 grid with B3/S23",
+  "expected": "It turns vertical after one step and returns after two.",
+  "edge_case": "Treat outside cells as dead and document the boundary."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "B06",
+  "project": "database-from-scratch",
+  "input": "Write key cup as 1, update to 2 and reopen",
+  "expected": "Reading cup returns 2 after restart.",
+  "edge_case": "Report an incomplete final record without losing earlier entries."
+}

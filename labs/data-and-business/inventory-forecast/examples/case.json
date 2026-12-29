@@ -1,0 +1,7 @@
+{
+  "id": "D47",
+  "project": "inventory-forecast",
+  "input": "Demand 6, 9, 12 followed by actual 10",
+  "expected": "Three-period mean predicts 9 and last-value baseline predicts 12 with absolute errors 1 and 2.",
+  "edge_case": "Flag insufficient history for the chosen window."
+}

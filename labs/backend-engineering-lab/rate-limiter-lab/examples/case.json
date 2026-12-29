@@ -1,0 +1,7 @@
+{
+  "id": "D33",
+  "project": "rate-limiter-lab",
+  "input": "Three requests at t=0, limit two per minute and two starting tokens",
+  "expected": "Both allow two requests and reject the third with 429.",
+  "edge_case": "Test the exact minute boundary without sleeping."
+}

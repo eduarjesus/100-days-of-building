@@ -1,0 +1,7 @@
+{
+  "id": "B10",
+  "project": "event-loop-visualizer",
+  "input": "Log A, schedule timer B, queue promise C, log D",
+  "expected": "The trace reads A, D, C, B.",
+  "edge_case": "Reset the trace between runs and ignore stale callbacks."
+}

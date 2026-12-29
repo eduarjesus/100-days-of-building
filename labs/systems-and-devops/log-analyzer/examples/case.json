@@ -1,0 +1,7 @@
+{
+  "id": "D39",
+  "project": "log-analyzer",
+  "input": "Two ERROR disk full lines and one INFO ready",
+  "expected": "One error group has count two.",
+  "edge_case": "Report malformed lines separately."
+}

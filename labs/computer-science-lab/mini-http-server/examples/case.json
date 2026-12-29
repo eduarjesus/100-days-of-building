@@ -1,0 +1,7 @@
+{
+  "id": "B02",
+  "project": "mini-http-server",
+  "input": "GET /hello returns hello",
+  "expected": "Status 200 and content length 5 match the response body.",
+  "edge_case": "Return 404 for any unknown resource without reading arbitrary paths."
+}

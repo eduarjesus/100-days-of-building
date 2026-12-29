@@ -1,0 +1,7 @@
+{
+  "id": "B09",
+  "project": "git-conflict-playground",
+  "input": "Two branches replace the same base line with red and blue",
+  "expected": "Merging creates one conflict and the learner resolves it to purple.",
+  "edge_case": "Refuse to initialize over an existing working tree."
+}

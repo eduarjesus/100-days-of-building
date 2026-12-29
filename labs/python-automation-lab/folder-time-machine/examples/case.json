@@ -1,0 +1,7 @@
+{
+  "id": "D14",
+  "project": "folder-time-machine",
+  "input": "Before a,b and after changed a,new c",
+  "expected": "Report a as modified, b as removed and c as added.",
+  "edge_case": "A second unchanged scan yields an empty diff."
+}

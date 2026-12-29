@@ -1,0 +1,7 @@
+{
+  "id": "D10",
+  "project": "batch-file-renamer",
+  "input": "a.jpg, b.jpg with prefix trip",
+  "expected": "Preview shows trip-01.jpg and trip-02.jpg.",
+  "edge_case": "Abort the whole batch if a target is occupied."
+}

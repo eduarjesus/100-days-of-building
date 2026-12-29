@@ -1,0 +1,7 @@
+{
+  "id": "D34",
+  "project": "cache-playground",
+  "input": "Capacity 2 with requests A, B, A, C",
+  "expected": "One hit and three misses leave A and C cached.",
+  "edge_case": "Capacity zero never stores an entry."
+}

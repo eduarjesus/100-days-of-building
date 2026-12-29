@@ -1,0 +1,7 @@
+{
+  "id": "D11",
+  "project": "pdf-toolkit",
+  "input": "Two-page A followed by one-page B",
+  "expected": "Page 3 of the merged document contains B’s only page.",
+  "edge_case": "Reject ranges outside the document without changing originals."
+}

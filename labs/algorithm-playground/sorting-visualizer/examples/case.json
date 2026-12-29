@@ -1,0 +1,7 @@
+{
+  "id": "D01",
+  "project": "sorting-visualizer",
+  "input": "[3, 1, 2]",
+  "expected": "All three produce [1, 2, 3] and report comparisons separately.",
+  "edge_case": "Preserve repeated values and stop on empty input."
+}

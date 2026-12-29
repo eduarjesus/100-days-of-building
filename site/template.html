@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>100 Days of Building · Eduardo Bermudez</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1180px;padding:clamp(16px,4vw,52px);color:#10243a;background:#f5f8fa;font:17px/1.5 system-ui,sans-serif}
+header,form{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}header{margin-bottom:24px}img{width:100%;display:block}h1{font-size:clamp(26px,4vw,38px);letter-spacing:-.04em;margin:32px 0 8px}p{margin:0 0 18px}a{color:#00635a;text-underline-offset:4px}form{margin-top:32px}input,select{color:inherit;background:white;padding:13px;border:1px solid #95abae;border-radius:8px;font:inherit}input{flex:1;min-width:0;width:100%}
+ul{margin:20px 0;padding:0;list-style:none;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(295px,100%),1fr))}
+li{background:white;border:1px solid #dbe5ea;border-radius:14px;padding:22px;display:flex;flex-direction:column}li[hidden]{display:none}small{font:600 13px monospace;color:#52677a;text-transform:uppercase;letter-spacing:.08em}h2{font-size:21px;line-height:1.25;overflow-wrap:anywhere}h2 a{color:#10243a;text-decoration:none}li a:hover{text-decoration:underline}li>a{margin-top:auto;font-weight:600}output{display:block;margin-top:15px}a:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #dd6b19}
+</style>
+<header><b>Eduardo Bermudez</b><a href="https://github.com/eduarjesus/100-days-of-building">View on GitHub ↗</a></header>
+<main><img src="banner.svg" alt="100 Days of Building">
+<h1>Pick a programming exercise</h1>
+<p>Explore {{total}} English project briefs and Spanish walkthroughs. <strong>{{daily}} daily challenges completed.</strong></p>
+<p lang="es">Elige un proyecto, predice el resultado del ejemplo y sigue el manual. Cada ficha incluye una prueba para comprobar tu solución.</p>
+<form role="search"><input type="search" aria-label="Search projects" placeholder="Search projects · Buscar proyectos"><select aria-label="Track"><option value="">All tracks</option><option value="D">Daily challenges</option><option value="B">Optional projects</option><option value="I">Integrations</option></select></form>
+<output aria-live="polite"></output><ul>{{cards}}</ul></main>
+<script>
+const search=document.querySelector("input"), track=document.querySelector("select"), cards=[...document.querySelectorAll("li")];
+const normalize=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replaceAll('-',' ');
+function filter(){
+  let count=0;
+  for(const card of cards){
+    card.hidden=!!(track.value && track.value!==card.dataset.group) || !normalize(card.textContent).includes(normalize(search.value.trim()));
+    if(!card.hidden) count++;
+  }
+  document.querySelector('output').textContent=count ? count+' results' : 'No matches. Try a different term or track.';
+}
+document.querySelector('form').onsubmit=e=>e.preventDefault();
+search.oninput=filter;track.onchange=filter;filter();
+</script></html>

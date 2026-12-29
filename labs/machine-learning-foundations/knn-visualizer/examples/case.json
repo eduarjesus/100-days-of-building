@@ -1,0 +1,7 @@
+{
+  "id": "D52",
+  "project": "knn-visualizer",
+  "input": "Points x=0 labeled A, x=2 and x=3 labeled B, query x=0.5",
+  "expected": "The prediction switches from A at k=1 to B at k=3.",
+  "edge_case": "Reject k larger than the training set."
+}

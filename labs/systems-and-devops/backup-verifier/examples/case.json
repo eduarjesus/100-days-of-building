@@ -1,0 +1,7 @@
+{
+  "id": "D40",
+  "project": "backup-verifier",
+  "input": "Manifest includes a, b, c and the copy lacks b with c changed",
+  "expected": "Report a unchanged, b missing and c modified.",
+  "edge_case": "Reject manifest paths outside the backup folder."
+}

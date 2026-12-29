@@ -1,0 +1,7 @@
+{
+  "id": "B07",
+  "project": "network-packet-journey",
+  "input": "Send the text hello between two simulated hosts",
+  "expected": "The receiver removes each simulated header in reverse order and recovers hello.",
+  "edge_case": "Stop the animation when a simulated frame is dropped."
+}

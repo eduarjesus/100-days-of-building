@@ -1,0 +1,7 @@
+{
+  "id": "D35",
+  "project": "webhook-inspector",
+  "input": "Receive event demo-1 and replay once",
+  "expected": "History shows the original and a linked replay with the same body.",
+  "edge_case": "Reject malformed JSON and exclude authorization headers."
+}

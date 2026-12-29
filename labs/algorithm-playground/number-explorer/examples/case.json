@@ -1,0 +1,7 @@
+{
+  "id": "D02",
+  "project": "number-explorer",
+  "input": "28",
+  "expected": "Even, composite and perfect because 1 + 2 + 4 + 7 + 14 = 28.",
+  "edge_case": "Treat 1 as neither prime nor composite."
+}

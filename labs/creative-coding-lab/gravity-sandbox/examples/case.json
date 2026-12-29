@@ -1,0 +1,7 @@
+{
+  "id": "D57",
+  "project": "gravity-sandbox",
+  "input": "Two equal stationary masses at opposite positions",
+  "expected": "After one step velocities point inward and total momentum stays near zero.",
+  "edge_case": "Avoid division by zero for coincident positions."
+}

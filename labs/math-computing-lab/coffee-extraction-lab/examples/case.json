@@ -1,0 +1,7 @@
+{
+  "id": "B16",
+  "project": "coffee-extraction-lab",
+  "input": "18 g of coffee at 1 to 16",
+  "expected": "Water mass is 288 g and doubling the dose requires 576 g.",
+  "edge_case": "Reject zero or negative ratios."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D29",
+  "project": "rest-api-from-scratch",
+  "input": "Create Read, rename it Study, then delete it",
+  "expected": "Creation returns 201, retrieval shows Study after editing and deletion returns 204.",
+  "edge_case": "Reading a deleted task returns 404."
+}

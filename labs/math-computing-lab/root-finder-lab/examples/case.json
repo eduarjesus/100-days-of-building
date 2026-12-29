@@ -1,0 +1,7 @@
+{
+  "id": "D20",
+  "project": "root-finder-lab",
+  "input": "x² − 2 on [1, 2], Newton starts at 1.5",
+  "expected": "Both approximate 1.414214 within 0.00001.",
+  "edge_case": "Stop Newton safely when the derivative is zero."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D31",
+  "project": "sql-mystery-game",
+  "input": "Reader 7 is Ada, book B was borrowed by 7 at 10:00 and by 8 at 12:00",
+  "expected": "A query for book B between 09:00 and 11:00 identifies Ada.",
+  "edge_case": "Two matching readers must appear as two leads."
+}

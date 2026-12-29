@@ -1,0 +1,7 @@
+{
+  "id": "D42",
+  "project": "raspberry-status-led",
+  "input": "Healthy, warning, offline, healthy",
+  "expected": "The simulator records green, amber, red, green in order.",
+  "edge_case": "An unknown state produces a distinct fallback and shutdown clears output."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D32",
+  "project": "api-response-explorer",
+  "input": "Mock 204 with an empty body",
+  "expected": "Show the status and timing without attempting JSON decoding.",
+  "edge_case": "Distinguish a timeout from a server error."
+}

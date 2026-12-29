@@ -1,0 +1,7 @@
+{
+  "id": "D09",
+  "project": "duplicate-file-finder",
+  "input": "Three identical 10-byte files",
+  "expected": "One group contains three files and 20 reclaimable bytes.",
+  "edge_case": "Exclude symbolic links from the count."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "B11",
+  "project": "tiny-shell",
+  "input": "Run echo coffee followed by exit",
+  "expected": "Print coffee once and terminate the prompt.",
+  "edge_case": "A missing program reports an error and returns to the prompt."
+}

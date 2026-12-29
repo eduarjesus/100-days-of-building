@@ -1,0 +1,7 @@
+{
+  "id": "B15",
+  "project": "decision-tree-explorer",
+  "input": "Training values 1,2 labeled low and 5,6 labeled high",
+  "expected": "A split at 3.5 sends 2 to low and 5 to high.",
+  "edge_case": "A single-class dataset produces a leaf without a split."
+}

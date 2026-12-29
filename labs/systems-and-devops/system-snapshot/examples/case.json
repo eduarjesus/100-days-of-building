@@ -1,0 +1,7 @@
+{
+  "id": "D36",
+  "project": "system-snapshot",
+  "input": "Mock memory 3 GiB used out of 4 GiB",
+  "expected": "Report 75% memory usage with the units stated.",
+  "edge_case": "Mark unavailable metrics as unknown."
+}

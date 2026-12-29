@@ -1,0 +1,7 @@
+{
+  "id": "D28",
+  "project": "offline-notebook",
+  "input": "Save a note called Coffee, disconnect and reload",
+  "expected": "The note remains readable and editable offline.",
+  "edge_case": "Report failed writes without displaying a saved indicator."
+}

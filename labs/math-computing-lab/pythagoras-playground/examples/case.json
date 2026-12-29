@@ -1,0 +1,7 @@
+{
+  "id": "D15",
+  "project": "pythagoras-playground",
+  "input": "Legs 3 km and 10 km",
+  "expected": "Hypotenuse √109 km, approximately 10.44 km, with square area 109 km².",
+  "edge_case": "Reject zero and negative lengths."
+}

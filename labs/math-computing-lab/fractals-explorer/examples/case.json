@@ -1,0 +1,7 @@
+{
+  "id": "D21",
+  "project": "fractals-explorer",
+  "input": "Start z at 0 and compare c = 0 with c = 2",
+  "expected": "The first stays bounded and the second exceeds magnitude 2 on iteration two.",
+  "edge_case": "Bound the iteration count for every pixel."
+}

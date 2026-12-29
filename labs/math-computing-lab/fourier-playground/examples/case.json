@@ -1,0 +1,7 @@
+{
+  "id": "D19",
+  "project": "fourier-playground",
+  "input": "One second of a 5 Hz sine sampled at 100 Hz",
+  "expected": "The dominant positive frequency is 5 Hz and reconstruction matches within 0.000001.",
+  "edge_case": "Handle a constant signal without inventing a nonzero peak."
+}

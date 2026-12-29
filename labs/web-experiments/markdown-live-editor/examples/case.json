@@ -1,0 +1,7 @@
+{
+  "id": "D23",
+  "project": "markdown-live-editor",
+  "input": "# Notes followed by a paragraph",
+  "expected": "The preview contains a heading and the exported source retains the # character.",
+  "edge_case": "Remove executable markup from preview and report unavailable storage."
+}

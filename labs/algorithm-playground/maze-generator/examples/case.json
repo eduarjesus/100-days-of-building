@@ -1,0 +1,7 @@
+{
+  "id": "D07",
+  "project": "maze-generator",
+  "input": "5×5 maze, seed 42",
+  "expected": "Two runs with the same settings produce identical walls and a connected route.",
+  "edge_case": "A 1×1 maze needs zero moves."
+}

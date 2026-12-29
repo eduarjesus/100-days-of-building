@@ -1,0 +1,7 @@
+{
+  "id": "D46",
+  "project": "excel-quality-auditor",
+  "input": "IDs A1, A1, A2 in A2:A4 and missing name in B4",
+  "expected": "Report duplicate cells A2 and A3 plus missing B4 without editing the workbook.",
+  "edge_case": "Ignore completely blank trailing rows."
+}

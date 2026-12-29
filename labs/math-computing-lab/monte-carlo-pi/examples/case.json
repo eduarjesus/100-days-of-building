@@ -1,0 +1,7 @@
+{
+  "id": "D16",
+  "project": "monte-carlo-pi",
+  "input": "Points (0,0), (1,0), (0,1), (1,1)",
+  "expected": "Three hits give an estimate of 3 with the boundary included.",
+  "edge_case": "Do not divide by zero before the first sample."
+}

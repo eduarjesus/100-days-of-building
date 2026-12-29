@@ -1,0 +1,7 @@
+{
+  "id": "B12",
+  "project": "graph-theory-lab",
+  "input": "Edges A–B, A–C and B–D with alphabetical neighbors",
+  "expected": "From A, BFS visits A,B,C,D and DFS visits A,B,D,C.",
+  "edge_case": "Leave isolated nodes unvisited from A."
+}

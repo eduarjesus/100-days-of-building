@@ -1,0 +1,7 @@
+{
+  "id": "B04",
+  "project": "memory-allocation-lab",
+  "input": "Allocate 4, 2 and 4 units in 10, then free the outer blocks",
+  "expected": "A contiguous request for 5 fails despite 8 free units.",
+  "edge_case": "Reject freeing an already free block."
+}

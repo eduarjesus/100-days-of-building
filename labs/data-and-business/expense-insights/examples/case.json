@@ -1,0 +1,7 @@
+{
+  "id": "D43",
+  "project": "expense-insights",
+  "input": "Food 12, travel 10, food 8",
+  "expected": "Food totals 20 of 30, approximately 66.67%.",
+  "edge_case": "Handle an empty period without dividing by zero."
+}

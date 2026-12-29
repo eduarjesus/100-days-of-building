@@ -1,0 +1,7 @@
+{
+  "id": "D17",
+  "project": "matrix-playground",
+  "input": "Row [2, 3] times column [4, 5]",
+  "expected": "Show 2×4 + 3×5 = 23 in a 1×1 result.",
+  "edge_case": "Report incompatible inner dimensions before calculation."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D12",
+  "project": "clipboard-transformer",
+  "input": "“  Hello   WORLD  ” with trim, collapse, lower",
+  "expected": "The result is “hello world”.",
+  "edge_case": "Empty text stays empty and nothing is logged."
+}

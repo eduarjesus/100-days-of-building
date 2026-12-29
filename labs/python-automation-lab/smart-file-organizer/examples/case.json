@@ -1,0 +1,7 @@
+{
+  "id": "D08",
+  "project": "smart-file-organizer",
+  "input": "notes.txt and photo.png",
+  "expected": "Preview shows txt/notes.txt and png/photo.png without moving either file.",
+  "edge_case": "Never overwrite an existing destination, even during undo."
+}

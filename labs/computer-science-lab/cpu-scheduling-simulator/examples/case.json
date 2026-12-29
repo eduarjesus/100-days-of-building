@@ -1,0 +1,7 @@
+{
+  "id": "B03",
+  "project": "cpu-scheduling-simulator",
+  "input": "A needs 5 ticks and B needs 2, both arrive at zero in A,B order",
+  "expected": "FIFO finishes A at 5 and SJF finishes B at 2. Round robin with quantum 1 finishes B at 4.",
+  "edge_case": "Skip idle time correctly before the first arrival."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D50",
+  "project": "text-frequency-lab",
+  "input": "Coffee, coffee and tea.",
+  "expected": "Coffee appears twice among four tokens and three distinct words.",
+  "edge_case": "Punctuation alone yields no tokens."
+}

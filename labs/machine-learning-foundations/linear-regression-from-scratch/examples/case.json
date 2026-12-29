@@ -1,0 +1,7 @@
+{
+  "id": "D51",
+  "project": "linear-regression-from-scratch",
+  "input": "Points (1,3), (2,5), (3,7)",
+  "expected": "Slope 2 and intercept 1 predict 9 for x = 4.",
+  "edge_case": "Detect a constant input feature before division."
+}

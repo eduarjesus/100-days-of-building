@@ -1,0 +1,7 @@
+{
+  "id": "D44",
+  "project": "loan-amortization-lab",
+  "input": "Opening balance 1000, rate 1% per period, payment 110",
+  "expected": "First interest is 10, principal is 100 and closing balance is 900.",
+  "edge_case": "Flag a payment that fails to reduce principal."
+}

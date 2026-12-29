@@ -1,0 +1,7 @@
+{
+  "id": "D38",
+  "project": "disk-usage-map",
+  "input": "Folder A contains 10 and 20 bytes, B contains 5",
+  "expected": "A ranks first at 30 bytes and the root totals 35.",
+  "edge_case": "Skip symlink loops and flag unreadable paths."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "B18",
+  "project": "project-cost-estimator",
+  "input": "Two fixed tasks costing 30 and 70",
+  "expected": "All runs total 100 and both percentiles equal 100.",
+  "edge_case": "Handle fixed bounds separately and reject a mode outside the range."
+}

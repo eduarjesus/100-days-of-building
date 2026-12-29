@@ -1,0 +1,7 @@
+{
+  "id": "D25",
+  "project": "regex-playground",
+  "input": "Pattern ([a-z]+)([0-9]+) on box42",
+  "expected": "One match contains groups box and 42.",
+  "edge_case": "Cancel a timed-out worker and allow the next run."
+}

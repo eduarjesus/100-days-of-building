@@ -1,0 +1,7 @@
+{
+  "id": "D30",
+  "project": "tiny-url-service",
+  "input": "Create a code for https://example.org and follow twice",
+  "expected": "Both requests redirect to the original URL and the counter reaches two.",
+  "edge_case": "Reject unsupported schemes and return 404 for unknown codes."
+}

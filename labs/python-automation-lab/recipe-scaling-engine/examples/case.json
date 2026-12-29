@@ -1,0 +1,7 @@
+{
+  "id": "B17",
+  "project": "recipe-scaling-engine",
+  "input": "3/4 cup for four servings scaled to six",
+  "expected": "Display 1 1/8 cups.",
+  "edge_case": "Reject zero starting servings and avoid mass to volume conversions without density."
+}

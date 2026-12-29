@@ -1,0 +1,7 @@
+{
+  "id": "B20",
+  "project": "tiny-version-control",
+  "input": "Snapshot tea as v1 and coffee as v2",
+  "expected": "The diff shows tea replaced by coffee while v1 remains readable.",
+  "edge_case": "Reject duplicate snapshot names and paths outside the sandbox."
+}

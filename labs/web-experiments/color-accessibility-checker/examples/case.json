@@ -1,0 +1,7 @@
+{
+  "id": "D22",
+  "project": "color-accessibility-checker",
+  "input": "Black on white",
+  "expected": "The ratio is 21 to 1 and identical colors yield 1 to 1.",
+  "edge_case": "Reject malformed hex input."
+}

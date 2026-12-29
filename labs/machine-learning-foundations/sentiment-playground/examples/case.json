@@ -1,0 +1,7 @@
+{
+  "id": "D53",
+  "project": "sentiment-playground",
+  "input": "Evaluation fixture with truth [+,+,−,−] and predictions [+,−,−,−]",
+  "expected": "Accuracy is 75% with one missed positive example.",
+  "edge_case": "Never fit the vocabulary on held-out text."
+}

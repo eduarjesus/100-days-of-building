@@ -1,0 +1,7 @@
+{
+  "id": "D04",
+  "project": "roman-numeral-engine",
+  "input": "1994",
+  "expected": "MCMXCIV converts back to 1994.",
+  "edge_case": "Reject IC and zero with a clear reason."
+}

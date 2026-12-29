@@ -1,0 +1,7 @@
+{
+  "id": "D18",
+  "project": "probability-simulator",
+  "input": "Enumerate all 36 ordered outcomes",
+  "expected": "Six outcomes sum to 7 and one sums to 2.",
+  "edge_case": "Keep bins with zero observations visible."
+}

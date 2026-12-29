@@ -1,0 +1,7 @@
+{
+  "id": "D55",
+  "project": "document-similarity",
+  "input": "Query coffee beans against coffee beans and ocean waves",
+  "expected": "The identical document ranks first and the disjoint document scores zero.",
+  "edge_case": "Explain when a query has no known terms."
+}

@@ -1,0 +1,7 @@
+{
+  "id": "D13",
+  "project": "csv-data-cleaner",
+  "input": "Rows (1, Ana), (1, Ana), (2, blank)",
+  "expected": "Two rows remain with one duplicate removed and one missing name flagged.",
+  "edge_case": "Preserve IDs such as 001 as strings."
+}

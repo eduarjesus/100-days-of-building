@@ -1,0 +1,7 @@
+{
+  "id": "B08",
+  "project": "image-compression-lab",
+  "input": "Matrix [[1,2],[2,4]] using rank 1",
+  "expected": "The reconstruction matches the original within 0.000001.",
+  "edge_case": "Reject a rank above the smaller dimension."
+}

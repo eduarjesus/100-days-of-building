@@ -1,0 +1,7 @@
+{
+  "id": "D27",
+  "project": "css-layout-lab",
+  "input": "Six cards in a grid of three equal columns",
+  "expected": "Two rows appear and exported CSS reproduces the layout.",
+  "edge_case": "Switching modes clears incompatible declarations."
+}

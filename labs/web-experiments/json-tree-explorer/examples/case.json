@@ -1,0 +1,7 @@
+{
+  "id": "D24",
+  "project": "json-tree-explorer",
+  "input": "{\"items\":[{\"id\":7}]}",
+  "expected": "Selecting 7 yields $.items[0].id.",
+  "edge_case": "Show null as a leaf and report invalid JSON separately."
+}

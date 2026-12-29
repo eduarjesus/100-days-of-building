@@ -1,0 +1,7 @@
+{
+  "id": "D03",
+  "project": "pathfinding-lab",
+  "input": "3×3 grid, opposite corners, center blocked",
+  "expected": "A route of four moves avoids the center.",
+  "edge_case": "Report unreachable if both exits from the start are blocked."
+}

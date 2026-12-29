@@ -1,0 +1,7 @@
+{
+  "id": "D45",
+  "project": "compound-interest-lab",
+  "input": "Initial 100, rate 10% per period, deposit 10 for two periods",
+  "expected": "Final value is 142 with 120 contributed and 22 earned.",
+  "edge_case": "A zero rate produces contributions only."
+}

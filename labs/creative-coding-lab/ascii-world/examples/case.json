@@ -1,0 +1,7 @@
+{
+  "id": "D59",
+  "project": "ascii-world",
+  "input": "One row of black, mid-gray and white pixels with ramp @+.",
+  "expected": "At original width the row is @+.",
+  "edge_case": "Reject an empty ramp."
+}

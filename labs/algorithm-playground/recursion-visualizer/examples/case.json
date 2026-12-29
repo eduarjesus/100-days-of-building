@@ -1,0 +1,7 @@
+{
+  "id": "D05",
+  "project": "recursion-visualizer",
+  "input": "factorial(3)",
+  "expected": "Frames descend to 0 and unwind to 6.",
+  "edge_case": "Reject negative input before creating frames."
+}

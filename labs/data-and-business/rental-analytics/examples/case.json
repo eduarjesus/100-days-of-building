@@ -1,0 +1,7 @@
+{
+  "id": "D49",
+  "project": "rental-analytics",
+  "input": "Monthly rent 1000, one vacant month and 2000 annual operating costs",
+  "expected": "Collected rent is 11000 and operating income is 9000 before financing.",
+  "edge_case": "Reject vacancy outside zero to twelve months."
+}
