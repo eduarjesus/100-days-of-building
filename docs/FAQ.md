@@ -4,7 +4,7 @@
 
 ## Where is the working code?
 
-This is the planning edition. Each project has a reserved source directory. Use the sample and acceptance checklist to define the first implementation.
+Start with [the D01 visualizer](https://eduarjesus.github.io/100-days-of-building/demos/d01/) or [run it locally](../labs/algorithm-playground/sorting-visualizer/README.md). The catalog distinguishes completed projects from planned exercises.
 
 ## What if a challenge takes longer than two hours?
 

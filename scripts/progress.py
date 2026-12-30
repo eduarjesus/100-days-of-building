@@ -48,12 +48,21 @@ def build():
     out = ROOT / "_site"
     out.mkdir(exist_ok=True)
     rows = []
+    # Publish only the browser assets allowed for each verified demo.
+    demos = {"D01": ("index.html", "main.js", "sort.js", "style.css")}
     for tag, path, title, done in items:
         href = REMOTE + escape(path, quote=True)
         status = "Completed" if done else "Planned"
+        demo = ""
+        if done and tag in demos:
+            target = out / "demos" / tag.lower()
+            target.mkdir(parents=True, exist_ok=True)
+            for name in demos[tag]:
+                copyfile(ROOT / path / "src" / name, target / name)
+            demo = f'<a href="demos/{tag.lower()}/" lang="es">Probar la demo →</a>'
         rows.append(f'<li data-group="{tag[0]}"><small>{tag} / {status}</small>'
                     f'<h2><a href="{href}">{escape(path.split("/")[-1])}</a></h2>'
-                    f'<p lang="es">{escape(title)}</p><a lang="es" href="{href}/Manual">Abrir manual →</a></li>')
+                    f'<p lang="es">{escape(title)}</p><a lang="es" href="{href}/Manual">Abrir manual →</a>{demo}</li>')
     page = (ROOT / "site/template.html").read_text()
     page = page.replace("{{cards}}", "\n".join(rows)).replace("{{daily}}", counts["Daily"])
     page = page.replace("{{total}}", str(len(items)))

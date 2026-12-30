@@ -11,7 +11,7 @@ cd labs/algorithm-playground/sorting-visualizer
 python3 --version
 ```
 
-Crea `src/index.html` y `src/main.js`. En el HTML incluye `<script type="module" src="./main.js"></script>`. Abre la página en la dirección local que indique la terminal.
+Para probar la demo, pasa directamente a «Ejecuta tu implementación». Si quieres reconstruirla, trabaja en una copia y compara después con [los generadores](../src/sort.js) y [los controles](../src/main.js).
 
 ## Construye el MVP
 
@@ -27,7 +27,7 @@ Crea `src/index.html` y `src/main.js`. En el HTML incluye `<script type="module"
 
 ## Ejecuta tu implementación
 
-Cuando hayas creado los archivos, desde `sorting-visualizer/` y con el mismo entorno:
+Desde `sorting-visualizer/` ejecuta el servidor local. El navegador carga módulos de JavaScript por HTTP.
 
 ```bash
 python3 -m http.server 8000 --bind 127.0.0.1 --directory src
@@ -44,6 +44,22 @@ Ensaya con 3, 1, 2 y verifica que los tres terminen en 1, 2, 3. Reinicia con 2, 
 **Resultado esperado** · `All three produce [1, 2, 3] and report comparisons separately.`
 
 **Prueba adicional** · `Preserve repeated values and stop on empty input.`
+
+## Predice y comprueba
+
+Con la lista inicial, pulsa **Paso** dos veces. Burbuja primero compara 3 y 1. Después los intercambia y escribe dos posiciones. Pulsa **Atrás** para recuperar la comparación. Cada panel guarda su propio historial.
+
+Cambia el campo a `3, 2, 1` y pulsa **Aplicar**. Antes de reproducir, predice cuál tocará menos posiciones. Selección coloca el 1 delante con un solo intercambio y deja todo ordenado. Burbuja intercambia tres pares. Inserción desplaza el 3 para colocar el 2, luego desplaza el 3 y el 2 para colocar el 1.
+
+| Algoritmo | Comparaciones | Escrituras |
+| --- | ---: | ---: |
+| Burbuja | 3 | 6 |
+| Selección | 3 | 2 |
+| Inserción | 3 | 5 |
+
+Durante una inserción puedes ver un valor repetido mientras la clave está guardada aparte. Tras colocar la clave se recuperan todos los valores. Usa listas de hasta 12 enteros de 0 a 99 y separa los números con comas.
+
+Para repetir las pruebas automáticas, ejecuta `node --test tests/sort.test.mjs` con Node.js 20 o posterior desde esta carpeta.
 
 ## Cierra la sesión
 

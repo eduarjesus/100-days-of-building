@@ -4,12 +4,12 @@
 
 How many comparisons does it take to sort `[3, 1, 2]`? Start with a pencil, trace three algorithms, then build a visualizer that checks your answer.
 
-[**Start day 1**](labs/algorithm-playground/sorting-visualizer/README.md) · [**Manuales en español**](docs/Manuales.md) · [Learning paths](docs/Home.md) · [MIT license](LICENSE)
+[**Try the visualizer**](https://eduarjesus.github.io/100-days-of-building/demos/d01/) · [**Start day 1**](labs/algorithm-playground/sorting-visualizer/README.md) · [**Manuales en español**](docs/Manuales.md) · [Learning paths](docs/Home.md) · [MIT license](LICENSE)
 
 ## Progress
 
 <!-- progress:start -->
-**Daily** 0/60 · **Optional** 0/20 · **Integration** 0/2 completed with source, tests and checked acceptance criteria.
+**Daily** 1/60 · **Optional** 0/20 · **Integration** 0/2 completed with source, tests and checked acceptance criteria.
 <!-- progress:end -->
 
 Each project pairs an English brief with a Spanish walkthrough, a worked example and an acceptance checklist. The first 60 days are mapped out. Days 61–100 are open for later selection.

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>D01 · Laboratorio de ordenamiento</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <header><span><i></i>100 Days of Building</span><span>D01 &nbsp; / &nbsp; Algoritmos</span></header>
+  <h1>Tres formas de ordenar<span>.</span></h1>
+  <p class="intro">Compara cómo se mueve cada número en la misma lista, paso a paso.</p>
+  <form>
+    <label for="numbers">Lista inicial</label>
+    <input id="numbers" value="3, 1, 2" placeholder="Lista vacía" autocomplete="off" aria-describedby="error">
+    <button>Aplicar</button>
+    <button id="sample" type="button">Otra lista</button>
+    <label class="speed" for="speed">Velocidad</label>
+    <select id="speed"><option value="1400">0.5×</option><option value="700" selected>1×</option><option value="350">2×</option><option value="175">4×</option></select>
+  </form>
+  <p id="error" role="alert"></p>
+  <div class="controls">
+    <button id="play">▶ Reproducir</button>
+    <button id="back">← Atrás</button>
+    <button id="step">Paso →</button>
+    <button id="reset">↺ Reiniciar</button>
+    <span id="position" aria-live="off"></span>
+    <progress aria-label="Avance"></progress>
+  </div>
+  <div id="panels" aria-live="polite"></div>
+  <template>
+    <article>
+      <div class="top"><h2></h2><small></small></div>
+      <canvas height="190" aria-hidden="true"></canvas>
+      <div class="numbers"></div>
+      <p class="message"></p>
+      <div class="stats"><div>Comparaciones<strong></strong></div><div>Escrituras<strong></strong></div></div>
+    </article>
+  </template>
+  <footer><strong id="lesson">¿Qué se cuenta?</strong><p id="summary"></p></footer>
+</main>
+<script type="module" src="main.js"></script>
+</body>
+</html>
