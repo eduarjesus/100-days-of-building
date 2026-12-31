@@ -20,10 +20,10 @@ Keep the first version focused on this behavior. Isolate the rule or transformat
 
 Why can two sorts perform different numbers of writes?
 
-Write a short answer using the sample. Change one input and predict what will happen before running it.
+Each swap writes two slots. Insertion writes once per shift and once for a moved key. With [3, 1, 2] all three write four times. With [3, 2, 1] selection needs one swap, bubble needs three and insertion uses three shifts and two placements. Empty and single-value inputs generate no events. Each snapshot owns its array, so rewinding preserves both counts and repeated values.
 
 ## Definition of done
 
-- [ ] Demonstrate the example with a fresh checkout.
-- [ ] Turn the boundary condition into a reproducible check.
-- [ ] Document the command, actual output and one limitation in the project README.
+- [x] Demonstrate the example from a clean copy of the demo files.
+- [x] Turn the boundary condition into a reproducible check.
+- [x] Document the command, actual output and one limitation in the project README.

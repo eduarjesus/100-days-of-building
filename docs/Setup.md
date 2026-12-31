@@ -12,7 +12,7 @@ sh scripts/create-folders.sh
 python3 scripts/check.py
 ```
 
-The shell script only creates directories. The checker validates project IDs, Spanish manuals, example metadata, the index and relative Markdown links. Each future implementation will document its own runtime and tests.
+The shell script only creates directories. The checker validates project IDs, Spanish manuals, example metadata, the index and relative Markdown links. The [D01 visualizer](../labs/algorithm-playground/sorting-visualizer/README.md) runs in a browser. Install Node.js 20 or later to run its tests and the full course suite.
 
 ## First publication checklist
 
